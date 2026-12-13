@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 660" width="940" height="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b1f24"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6a4fb3"/></marker></defs>
+<rect width="940" height="660" fill="#ffffff"/>
+<rect x="190" y="40" width="730" height="590" rx="22" fill="#ffffff" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="210" y="66" font-size="14" font-weight="700" fill="#1b1f24">AWS Region · us-east-1</text>
+<rect x="208" y="78" width="694" height="530" rx="12" fill="#fff8ec" stroke="#d98a00" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="220" y="98" font-size="12" font-weight="600" fill="#b36b00">lab VPC · subnet 10.3.45.0/25</text>
+<rect x="20" y="270" width="140" height="100" rx="12" fill="#ede7f6" stroke="#5e35b1" stroke-width="2"/>
+<text x="90" y="313" text-anchor="middle" font-weight="700" fill="#1b1f24">Client</text><text x="90" y="334" text-anchor="middle" font-size="12" fill="#374151">Web browser</text><text x="90" y="352" text-anchor="middle" font-size="12" fill="#374151">curl / loadTest.py</text>
+<line x1="160" y1="320" x2="240" y2="320" stroke="#1b1f24" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="196" y="306" text-anchor="middle" font-size="12" font-weight="600" fill="#1b1f24">HTTP :80</text>
+<rect x="240" y="265" width="190" height="110" rx="12" fill="#ff9900" fill-opacity="0.18" stroke="#d98a00" stroke-width="2"/>
+<text x="335" y="297" text-anchor="middle" font-weight="700" fill="#1b1f24">router</text><text x="335" y="317" text-anchor="middle" font-size="12" fill="#374151">10.3.45.10 + Elastic IP</text><text x="335" y="337" text-anchor="middle" font-size="12" font-weight="600" fill="#b36b00">iptables DNAT</text><text x="335" y="355" text-anchor="middle" font-size="11" fill="#4b5563">statistic random</text>
+<rect x="540" y="110" width="240" height="84" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="660.0" y="136" text-anchor="middle" font-weight="700" fill="#1b1f24">www</text>
+<text x="660.0" y="156" text-anchor="middle" font-size="12" fill="#374151">10.3.45.11 · Apache :80</text>
+<text x="660.0" y="174" text-anchor="middle" font-size="11" fill="#4b5563">EBS /var/www/html · SSH via router :2211</text>
+<line x1="430" y1="320" x2="540" y2="152.0" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<rect x="478.2" y="204.84" width="40" height="20" rx="4" fill="#ffffff"/><text x="498.2" y="220.84" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">25%</text>
+<rect x="540" y="235" width="240" height="84" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="660.0" y="261" text-anchor="middle" font-weight="700" fill="#1b1f24">www-slave1</text>
+<text x="660.0" y="281" text-anchor="middle" font-size="12" fill="#374151">10.3.45.21 · Apache :80</text>
+<text x="660.0" y="299" text-anchor="middle" font-size="11" fill="#4b5563">EBS /var/www/html · SSH via router :2221</text>
+<line x1="430" y1="320" x2="540" y2="277.0" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<rect x="478.2" y="282.34" width="40" height="20" rx="4" fill="#ffffff"/><text x="498.2" y="298.34" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">25%</text>
+<rect x="540" y="360" width="240" height="84" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="660.0" y="386" text-anchor="middle" font-weight="700" fill="#1b1f24">www-slave2</text>
+<text x="660.0" y="406" text-anchor="middle" font-size="12" fill="#374151">10.3.45.22 · Apache :80</text>
+<text x="660.0" y="424" text-anchor="middle" font-size="11" fill="#4b5563">EBS /var/www/html · SSH via router :2222</text>
+<line x1="430" y1="320" x2="540" y2="402.0" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<rect x="478.2" y="359.84" width="40" height="20" rx="4" fill="#ffffff"/><text x="498.2" y="375.84" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">25%</text>
+<rect x="540" y="485" width="240" height="84" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="660.0" y="511" text-anchor="middle" font-weight="700" fill="#1b1f24">www-slave3</text>
+<text x="660.0" y="531" text-anchor="middle" font-size="12" fill="#374151">10.3.45.23 · Apache :80</text>
+<text x="660.0" y="549" text-anchor="middle" font-size="11" fill="#4b5563">EBS /var/www/html · SSH via router :2223</text>
+<line x1="430" y1="320" x2="540" y2="527.0" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<rect x="478.2" y="437.34000000000003" width="40" height="20" rx="4" fill="#ffffff"/><text x="498.2" y="453.34000000000003" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">25%</text>
+<path d="M780,277.0 h26 V152.0 h-26" fill="none" stroke="#6a4fb3" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#b)"/>
+<path d="M780,402.0 h48 V152.0 h-48" fill="none" stroke="#6a4fb3" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#b)"/>
+<path d="M780,527.0 h70 V152.0 h-70" fill="none" stroke="#6a4fb3" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#b)"/>
+<text x="884" y="330" text-anchor="middle" font-size="12" font-weight="700" fill="#6a4fb3" transform="rotate(-90 884 330)">rsync over SSH · cron every 5 min</text>
+<text x="220" y="598" font-size="12" fill="#374151">Each slave pulls from and pushes to www. Slaves do not sync with each other directly.</text>
+</svg>
