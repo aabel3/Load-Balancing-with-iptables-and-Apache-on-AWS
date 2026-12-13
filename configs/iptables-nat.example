@@ -1,0 +1,16 @@
+# Example of the NAT table on the router after Part 3 (iptables-save format)
+# Public ports 2211-2223 forward SSH; port 80 is split four ways.
+*nat
+:PREROUTING ACCEPT [0:0]
+:INPUT ACCEPT [0:0]
+:OUTPUT ACCEPT [0:0]
+:POSTROUTING ACCEPT [0:0]
+-A PREROUTING -p tcp -m tcp --dport 2211 -j DNAT --to-destination 10.3.45.11:22
+-A PREROUTING -p tcp -m tcp --dport 2221 -j DNAT --to-destination 10.3.45.21:22
+-A PREROUTING -p tcp -m tcp --dport 2222 -j DNAT --to-destination 10.3.45.22:22
+-A PREROUTING -p tcp -m tcp --dport 2223 -j DNAT --to-destination 10.3.45.23:22
+-A PREROUTING -p tcp -m tcp --dport 80 -m statistic --mode random --probability 0.25000000000 -j DNAT --to-destination 10.3.45.11:80
+-A PREROUTING -p tcp -m tcp --dport 80 -m statistic --mode random --probability 0.33333000000 -j DNAT --to-destination 10.3.45.21:80
+-A PREROUTING -p tcp -m tcp --dport 80 -m statistic --mode random --probability 0.50000000000 -j DNAT --to-destination 10.3.45.22:80
+-A PREROUTING -p tcp -m tcp --dport 80 -j DNAT --to-destination 10.3.45.23:80
+COMMIT

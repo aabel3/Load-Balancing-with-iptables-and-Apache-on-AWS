@@ -1,0 +1,8 @@
+# Crontab for www-slave1, www-slave2 and www-slave3 (edit with: crontab -e)
+# Replace <user> with your Linux user. The key is the passwordless sync key made in Part 1.
+# Every 5 minutes: pull from www, then push to www.
+*/5 * * * * rsync -e "ssh -i /home/<user>/.ssh/id_rsa_wwwsync" -au --exclude="nextcloud" <user>@10.3.45.11:/var/www/html/* /var/www/html
+*/5 * * * * rsync -e "ssh -i /home/<user>/.ssh/id_rsa_wwwsync" -au --exclude="nextcloud" /var/www/html/* <user>@10.3.45.11:/var/www/html
+
+# Alternative: the same job with locking and a log file (see scripts/sync-www.sh)
+# */5 * * * * /home/<user>/sync-www.sh
