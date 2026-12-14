@@ -36,8 +36,6 @@ Load-Balancing-with-iptables-and-Apache-on-AWS/
 ├── configs/
 │   ├── crontab.example              # rsync cron lines for the slaves
 │   └── iptables-nat.example         # the router's NAT table when finished
-├── demo/
-│   └── demo-script.md               # what to show in the recording; place the video here
 ├── docs/
 │   ├── images/topology.svg
 │   ├── topology.md                  # instances, addressing, security groups, iptables rules
