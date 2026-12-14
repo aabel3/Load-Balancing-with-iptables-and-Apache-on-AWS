@@ -1,6 +1,6 @@
-# Load Balancing with iptables and Apache on AWS
+# Load Balancing with iptables and Apache on Amazon Web Services (AWS)
 
-A hands-on **Amazon Web Services** project that spreads website traffic across four **Apache** web servers with nothing but **iptables**. A router instance with a public Elastic IP uses **DNAT** rules with the **statistic** module to send each new connection to one of four servers (`www` and three slaves cloned from **AMIs**). **rsync over SSH**, scheduled by **cron**, keeps the web content identical on every server, and a **Python** load test proves the split.
+A hands-on **Amazon Web Services (AWS)** project that spreads website traffic across four **Apache** web servers with nothing but **iptables**. A router instance with a public Elastic IP uses **DNAT** rules with the **statistic** module to send each new connection to one of four servers (`www` and three slaves cloned from **AMIs**). **rsync over SSH**, scheduled by **cron**, keeps the web content identical on every server, and a **Python** load test proves the split.
 
 ![Platform](https://img.shields.io/badge/Platform-Amazon%20Web%20Services-FF9900)
 ![Compute](https://img.shields.io/badge/Compute-EC2%20and%20Amazon%20Linux%202023-232F3E)
